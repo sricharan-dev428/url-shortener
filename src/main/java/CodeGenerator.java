@@ -7,7 +7,7 @@ public class CodeGenerator {
 
     public String generateCode() {
         StringBuilder stringBuilder = new StringBuilder();
-        for (int i = 0; i < ALPHABET.length(); i++) {
+        for (int i = 0; i < CODE_LENGTH; i++) {
             int index = random.nextInt(ALPHABET.length());
             stringBuilder.append(ALPHABET.charAt(index));
         }
